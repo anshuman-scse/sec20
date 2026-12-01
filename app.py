@@ -37,6 +37,6 @@ value=7.0
 )
 # Prediction
 if st.button("Predict Result"):
-	input_data = pd.DataFrame([{"Study_Hours": study_hours, "Attendance": attendance, "Assignment_Score": assignment_score, "CGPA_3": cgpa}])
+input_data = pd.DataFrame([{"Study_Hours": study_hours, "Attendance": attendance, "Assignment_Score": assignment_score, "CGPA_3": cgpa}])
 	prediction = model.predict(input_data)
 	st.success(f"Predicted Student Result: {prediction[0]}")
